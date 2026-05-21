@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\giacomo.ferrari\\source\\repos\\Percettrone\\Percettrone\\Percettrone.csproj": {}
+    "C:\\Users\\giacomo.ferrari\\Desktop\\Rete Neurale\\Percettrone\\Percettrone\\Percettrone.csproj": {}
   },
   "projects": {
-    "C:\\Users\\giacomo.ferrari\\source\\repos\\Percettrone\\Percettrone\\Percettrone.csproj": {
+    "C:\\Users\\giacomo.ferrari\\Desktop\\Rete Neurale\\Percettrone\\Percettrone\\Percettrone.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\giacomo.ferrari\\source\\repos\\Percettrone\\Percettrone\\Percettrone.csproj",
+        "projectUniqueName": "C:\\Users\\giacomo.ferrari\\Desktop\\Rete Neurale\\Percettrone\\Percettrone\\Percettrone.csproj",
         "projectName": "Percettrone",
-        "projectPath": "C:\\Users\\giacomo.ferrari\\source\\repos\\Percettrone\\Percettrone\\Percettrone.csproj",
+        "projectPath": "C:\\Users\\giacomo.ferrari\\Desktop\\Rete Neurale\\Percettrone\\Percettrone\\Percettrone.csproj",
         "packagesPath": "C:\\Users\\giacomo.ferrari\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\giacomo.ferrari\\source\\repos\\Percettrone\\Percettrone\\obj\\",
+        "outputPath": "C:\\Users\\giacomo.ferrari\\Desktop\\Rete Neurale\\Percettrone\\Percettrone\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

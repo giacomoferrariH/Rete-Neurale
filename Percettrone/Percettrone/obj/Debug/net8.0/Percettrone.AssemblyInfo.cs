@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Percettrone")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57b60a7809124eec71fe1113be428913591e92ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("Percettrone")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Percettrone")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
